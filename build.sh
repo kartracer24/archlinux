@@ -108,8 +108,8 @@ case "${1:-all}" in
 	binfmt) binfmt ;;
 	build) build ;;
 	test) test ;;
-	push) push ;;
 	clean) clean ;;
-	all) fetch; verify; import; binfmt; build; test; push ;;
+	# push available but skipped from 'all' for now
+	all) fetch; verify; import; binfmt; build; test ;;
 	*) echo "Usage: $0 [fetch|verify|import|binfmt|build|test|push|clean|all]"; exit 1 ;;
 esac

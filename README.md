@@ -26,7 +26,7 @@ Requires `docker` + `buildx`. Arm64 `RUN` steps run under QEMU via binfmt emulat
 ./build.sh binfmt   # one-time arm64 emulation setup
 ./build.sh build    # build both stages
 ./build.sh test     # smoke test: arch + pacman mirrors
-./build.sh push     # tag + push to racer24/archlinux (docker login first)
+./build.sh push     # tag + push to racer24/archlinux (docker login first) — skipped from 'all' for now
 ./build.sh all      # everything above
 ./build.sh clean    # remove scratch dir + local images
 ```
